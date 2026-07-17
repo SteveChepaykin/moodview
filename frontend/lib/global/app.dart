@@ -1,0 +1,16 @@
+import 'package:flutter/material.dart';
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'MoodView',
+      theme: ThemeData(
+        colorScheme: .fromSeed(seedColor: Colors.green),
+      ),
+      home: const MainPage(),
+    );
+  }
+}
